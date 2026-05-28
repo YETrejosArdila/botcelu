@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.tradebot",
+  "appName": "TradeBot",
+  "webDir": "ui",
+  "bundledWebRuntime": false
+}

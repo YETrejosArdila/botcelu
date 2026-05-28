@@ -1,0 +1,16 @@
+{
+  "name": "tradebot-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "python -m http.server 8000 --directory ui",
+    "cap:install": "npm install @capacitor/cli @capacitor/core",
+    "cap:add:android": "npx cap add android",
+    "cap:copy": "npx cap copy",
+    "cap:open:android": "npx cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.0.0",
+    "@capacitor/core": "^5.0.0"
+  }
+}
